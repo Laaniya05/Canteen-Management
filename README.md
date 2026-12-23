@@ -1,54 +1,94 @@
-# CanteenManagement
-![alt text](/logo.png)
+# Canteen Management System
 
-<h2> Flutter App source code : <a href="https://github.com/shekhutsav1962001/canteenApp">view</a></h2> 
+## Project Overview
 
-<h3> Youtube video : <a href="https://youtu.be/iA74WKpVODI">view</a></h3> 
+Canteen Management System is a full-stack web application developed to simplify and automate canteen operations. The system helps users browse food items, place orders, and manage canteen activities through an organized digital platform.
 
-# Technology-Used
+The application reduces manual work, improves order management, and provides an efficient way to handle food services in colleges or organizations.
 
-- MongoDB
-- Express.js
+## Features
+
+- User-friendly canteen ordering system
+- Food item management
+- Online food ordering workflow
+- User authentication
+- Order tracking and management
+- Admin-side management features
+- Database-driven application
+
+## Technology Stack
+
+### Frontend
 - Angular
+
+### Backend
 - Node.js
+- Express.js
 
+### Database
+- MongoDB
 
-# How_To_Run
+### Tools
+- Git & GitHub
+- Visual Studio Code
 
-- ## How To run backend 
+## System Workflow
+
+1. User logs into the application.
+2. User views available food items.
+3. User selects items and places orders.
+4. Order details are stored in the database.
+5. Admin manages food items and order information.
+
+## Project Structure
 
 ```
-$ git clone https://github.com/shekhutsav1962001/CanteenManagement
-$ cd CanteenManagement
-
-$ cd backend
-$ npm install
-
-$ npm run dev
+Canteen-Management/
+│
+├── backend/
+│
+├── frontend/
+│
+└── README.md
 ```
 
-- ## How To run Front-end App(Angular)
+## Installation and Setup
 
+### Backend Setup
+
+```bash
+git clone https://github.com/Harshitha305/Canteen-Management.git
+cd Canteen-Management
+cd backend
+npm install
+npm run dev
 ```
-$ git clone https://github.com/shekhutsav1962001/CanteenManagement
-$ cd CanteenManagement
 
-$ cd frontend
-$ cd canteen
-$ npm install
+### Frontend Setup
 
-$ ng serve 
+```bash
+cd frontend
+cd canteen
+npm install
+ng serve
 ```
 
-### .env file as below
+## Future Enhancements
 
-```javascript
-URL = database connection url
-EMAILPASSWORD = app password for email
-ABC = hello152 (used for testing you can find reference and remove it)
-PQR = 589 (used for testing you can find reference and remove it)
-SECRETKEY = some random secret key
-//below 2 is of GCP bucket you can find its reference and remove it if you are not using GCP bucket 
-KEYFILE = cloud9032-a51743abb29e.json
-BUCKET = canteen-assets
-```
+- Online payment integration
+- Mobile application support
+- Real-time order notifications
+- Advanced analytics dashboard
+- AI-based food recommendations
+
+## Application
+
+- College canteens
+- Office cafeterias
+- Food service management systems
+
+## Author
+
+**A N R Laaniya**
+
+GitHub: https://github.com/Laaniya05
